@@ -1,0 +1,8 @@
+version: v1
+plugins:
+  - plugin: dart
+    out: lib/generated
+    opt:
+      - grpc
+inputs:
+  - ../protobuf-multigit-central-registry/proto
